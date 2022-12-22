@@ -1,0 +1,2 @@
+# CameraEditor
+* Unity Editor's `CameraEditor`'s `Target Eye` field doesn't automatically refresh if the `Camera.stereoTargetEye` property is being set via script. _(Field gets properly refreshed on Udonity when modifying via Unity Editor's inspector)_
