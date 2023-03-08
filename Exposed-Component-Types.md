@@ -113,7 +113,7 @@
 | `UnityEngine.UI.Toggle` | :x: |
 | `UnityEngine.UI.ToggleGroup` | :x: |
 | `UnityEngine.UI.VerticalLayoutGroup` | :x: |
-| `UnityEngine.WheelCollider` | :x: |
+| `UnityEngine.WheelCollider` | :heavy_check_mark: |
 | `UnityEngine.WheelJoint2D` | :x: |
 | `UnityEngine.LightProbeProxyVolume` | :x: |
 | `VRC.SDK3.Components.VRCAvatarPedestal` | :heavy_check_mark: |
