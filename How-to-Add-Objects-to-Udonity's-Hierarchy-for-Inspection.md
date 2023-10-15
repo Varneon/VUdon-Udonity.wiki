@@ -1,4 +1,4 @@
-> <h3>:information_source: By default, Udonity doesn't display any of the objects from your scene in its hierarchy due to performance reasons.</h3>
+> :information_source: By default, Udonity doesn't display any of the objects from your scene in its hierarchy due to performance reasons.
 
 In order to inspect objects in your scene using Udonity, you have 3 options:
 
