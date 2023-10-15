@@ -47,3 +47,11 @@ Click the orange buttons below to complete the steps:
 ![image](https://github.com/Varneon/VUdon-Udonity/assets/26690821/2ecf391b-5d9b-4cf8-b32c-9c36a5197a4b)
 
 > :heavy_check_mark:You should now have the Udonity Editor in your scene and it should be functional as soon as you enter the playmode using ClientSim or build the world.
+
+***
+
+## Follow the further instructions on these pages to finalize the setup of Udonity
+
+> [How to Add Objects to Udonity's Hierarchy for Inspection](https://github.com/Varneon/VUdon-Udonity/wiki/How-to-Add-Objects-to-Udonity's-Hierarchy-for-Inspection)
+
+> [How to Make Your Unity Project's Asset Database Available in Udonity](https://github.com/Varneon/VUdon-Udonity/wiki/How-to-Make-Your-Unity-Project's-Asset-Database-Available-in-Udonity)
