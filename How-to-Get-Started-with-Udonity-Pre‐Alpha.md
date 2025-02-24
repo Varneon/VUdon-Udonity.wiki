@@ -1,9 +1,10 @@
 # 1. Import Everything from TextMeshPro!
 
-> [!WARNING]
+> [!CAUTION]
 > <i>Not importing TextMeshPro Essentials, Examples and Extras before importing Udonity may cause Udonity to become permanently corrupted for builds.</i>
 
-In order for Udonity to function properly, you have to import both the [_**TextMeshPro Essential Resources**_](https://docs.unity3d.com/Packages/com.unity.textmeshpro@3.0/manual/index.html#installation) **AND** [_**TextMeshPro Examples and Extras**_](https://docs.unity3d.com/Packages/com.unity.textmeshpro@3.0/manual/index.html#installation) from TextMeshPro.
+> [!WARNING]
+> In order for Udonity to function properly, you have to import both the [_**TextMeshPro Essential Resources**_](https://docs.unity3d.com/Packages/com.unity.textmeshpro@3.0/manual/index.html#installation) **AND** [_**TextMeshPro Examples and Extras**_](https://docs.unity3d.com/Packages/com.unity.textmeshpro@3.0/manual/index.html#installation) from TextMeshPro.
 
 You can import both packages from your toolbar:
 * `Window`
@@ -16,6 +17,9 @@ You can import both packages from your toolbar:
 ***
 
 # 2. Add Repository Listings to Your VRChat Creator Companion
+
+>[!IMPORTANT]
+>Importing Udonity via VCC is highly recommended due to the large number of package dependencies!
 
 Head over to https://vpm.varneon.com/ and add both the `VUdon` and `VUdon - Experimental` listings to your VCC
 
@@ -60,7 +64,8 @@ Click the orange buttons below to complete the steps:
 
 ![image](https://github.com/Varneon/VUdon-Udonity/assets/26690821/2ecf391b-5d9b-4cf8-b32c-9c36a5197a4b)
 
-> :heavy_check_mark:You should now have the Udonity Editor in your scene and it should be functional as soon as you enter the playmode using ClientSim or build the world.
+>[!TIP]
+>You should now have the Udonity Editor in your scene and it should be functional as soon as you enter the playmode using ClientSim or build the world.
 
 ***
 
